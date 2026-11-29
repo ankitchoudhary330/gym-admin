@@ -1,0 +1,6 @@
+{
+  "name": "RestaurantDetails",
+  "version": "0.0.0",
+  "main": "RestaurantDetails.js",
+  "private": true
+}

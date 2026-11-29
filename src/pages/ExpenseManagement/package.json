@@ -1,0 +1,6 @@
+{
+  "name": "ExpenseManagement",
+  "version": "0.0.0",
+  "main": "ExpenseManagement.js",
+  "private": true
+}

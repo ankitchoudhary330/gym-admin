@@ -1,0 +1,6 @@
+{
+  "name": "MealManagement",
+  "version": "0.0.0",
+  "main": "MealManagement.js",
+  "private": true
+}

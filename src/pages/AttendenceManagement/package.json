@@ -1,0 +1,6 @@
+{
+  "name": "AttendenceManagement",
+  "version": "0.0.0",
+  "main": "AttendenceManagement.js",
+  "private": true
+}

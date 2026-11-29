@@ -1,0 +1,6 @@
+{
+  "name": "SmsManagement",
+  "version": "0.0.0",
+  "main": "SmsManagement.js",
+  "private": true
+}

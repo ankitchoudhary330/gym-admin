@@ -1,0 +1,6 @@
+{
+  "name": "PaymentManagement",
+  "version": "0.0.0",
+  "main": "PaymentManagement.js",
+  "private": true
+}
